@@ -11,6 +11,7 @@ In this page, you can find the coding guidelines to contribute to the project. E
     - Inside an `exception` block, use `logger.exception()` or `self.log_exception()`. Avoid `log_error` because the full stack trace will not be used.
     - There's no need to catch exceptions with `exception Exception as e` when calling `log_exception` because the exception context is automatically sent.
 1. **Avoid** `import *`. Follow [PEP 8](https://www.python.org/dev/peps/pep-0008/#imports) and/or use [isort](https://github.com/timothycrosley/isort).
+1. **Never** push code or files that contain sensitive data in them, whether that's passwords, tokens, API keys, personal identifiable information and so on. Case in point, **never** push your `local.env` to GitHub, nor store secrets in GitHub code (maybe in GitHUb's native secret's manager, if that's your choice).
 1. Write code comments to explain the why or explain what is not obvious. Do not overuse them.
 1. Write [unit tests](https://docs.djangoproject.com/en/2.1/topics/testing/). We use [pytest](https://docs.pytest.org/en/latest/).
     - Long term goal: have high coverages in the future and start writing some integration and end-to-end tests.
