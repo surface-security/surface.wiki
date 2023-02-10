@@ -8,7 +8,6 @@
 - [Troubleshooting](#troubleshooting)
 - [Specific Surface modules](#specific-surface-modules)
   * [Scanners](#scanners)
-  * [Cron jobs / dkron](#cron-jobs--dkron)
 
 The following sections covers a fully detailed list of steps on how to set up and start Surface locally. The first sections are both useful for development but also for users, if they desire to not use Docker. 
 
