@@ -19,7 +19,7 @@ The following sections covers a fully detailed list of steps on how to set up an
     * `brew install python3.9` (restart the Terminal/iTerm after the installation is completed)
     * `apt install python3.9`
     *  ...
-1) `git clone git@github.com:surface-security/surface.git` (ssh config is required - https://docs.gitlab.com/ce/ssh/)
+1) `git clone git@github.com:surface-security/surface.git` (ssh config is required - https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 1) `cd ./surface`
 1) Install OS dependencies
     * macOS - `brew install openssl mysql freetds`
