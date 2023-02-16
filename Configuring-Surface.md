@@ -10,12 +10,12 @@ The below recommendations is based on environment variables for simplicity.
 
 | Setting (in your `surface/settings.py`) | Recommended value | Description |
 | ------- | ------- | ----------- |
-| **SECRET_KEY** (mandatory) | `ENV_VAR('SURF_SECRET_KEY', default='NOT_THIS_ONE')` | SECURITY WARNING: keep the secret key used in production secret! You can use the default for development environments but you should generate and store a production one elsewhere. |
 | **SURF_DATABASE_URL** (mandatory) | `ENV_VAR.db('SURF_DATABASE_URL', default='sqlite:////' + str(BASE_DIR / 'db.sqlite3'))` | This option lets you configure the database URL Django should use. Defaults to a local `sqlite3` database |
 | **SURF_DATABASE_USER** (mandatory if MySQL or PostgreSQL, optional if SQLite) | `ENV_VAR('SURF_DATABASE_USER')` | User to connect to the database (it's possible to configure authentication for SQLite databases) |
 | **SURF_DATABASE_PASSWORD** (mandatory if MySQL or PostgreSQL, optional if SQLite) | `ENV_VAR('SURF_DATABASE_PASSWORD')` | Password of the user to connect to the database. |
 | **SURF_DEBUG** (optional) | `ENV_VAR.bool('SURF_DEBUG', default=True)` | Whether to run Django in debug mode or not. In production this option should be **false** as it is a security risk. |
 | **SURF_ALLOWED_HOSTS** (optional) | `ENV_VAR.list('SURF_ALLOWED_HOSTS', default=['127.0.0.1', 'localhost'])` | This option allows configuring hosts to which Django serves to. |
+| **AVZONE** (optional) | `ENV_VAR('SURF_AVZONE', default='dev')` | This variable allows configuring an availability zone for surface. |
 
 ## Scanner Framework
 
@@ -29,7 +29,7 @@ The below recommendations is based on environment variables for simplicity.
 | **SCANNERS_DOCKER_CLIENT_KEY_PATH** (optional) | `ENV_VAR('SURF_SCANNERS_DOCKER_CLIENT_KEY_PATH', default='')` | For more details, see [Docker official documentation](https://docs.docker.com/engine/security/protect-access/#use-tls-https-to-protect-the-docker-daemon-socket) |
 | **SCANNERS_DOCKER_CLIENT_CERT** (optional) | `ENV_VAR('SURF_SCANNERS_DOCKER_CLIENT_CERT', default='')` | For more details, see [Docker official documentation](https://docs.docker.com/engine/security/protect-access/#use-tls-https-to-protect-the-docker-daemon-socket) |
 | **SCANNERS_DOCKER_CLIENT_CERT_PATH** (optional) | `ENV_VAR('SURF_SCANNERS_DOCKER_CLIENT_CERT_PATH', default='')` | For more details, see [Docker official documentation](https://docs.docker.com/engine/security/protect-access/#use-tls-https-to-protect-the-docker-daemon-socket) |
-| **AVZONE** (optional) | `ENV_VAR('SURF_AVZONE', default='dev')` | This variable allows configuring an availability zone for surface. 
+
 
 ## Dkron Application
 
