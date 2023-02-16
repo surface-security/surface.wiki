@@ -2,6 +2,10 @@
 
 - [[Home]]
 
+## Using
+
+- [[Configuring Surface]]
+
 ## Contributing
 
 - [[Contributing Guidelines]]
