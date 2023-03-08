@@ -1,5 +1,3 @@
-# Creating Custom Input Generator and Parsers
-
 If you need a new input generator or a new result parser, create a new app named `scanner_YOURSCANNER`.
 
 In this app, define the new input generator and/or parser in a file named `scanners.py`, it will be auto-discovered and imported by this app.
