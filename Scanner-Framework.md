@@ -4,4 +4,4 @@ The Framework will pick targets based on the `Input`. The `Input` is a customisa
 
 
 - [[Creating a new scanner]]
-- [[Creating a custom input]]
+- [[Creating a custom input generator]]
