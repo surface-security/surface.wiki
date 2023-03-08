@@ -5,6 +5,9 @@
 ## Using
 
 - [[Configuring Surface]]
+- [[Scanner Framework]]
+    - [[Creating a new scanner]]
+    - [[Creating a custom Input]]
 
 ## Contributing
 
