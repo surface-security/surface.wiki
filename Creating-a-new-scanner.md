@@ -32,7 +32,7 @@ The important fields:
 * `Image`: the name of the scanner repository, without the whole group `https://gitlab.com/security.surf/scanners/nmap` is `nmap`.
 * `Tag`: usually default `latest` will be fine, but the default gitlab.com pipelines also builds images from branches, so feel free to use a branch tag for testing or versioning
 * `Rootbox`: which rootbox to use
-* `Input`: the input generator to use. This will be responsible for creating the input file passed to the docker. Try to re-use the existing ones if they make sense to your scanner. If they don't, see [[Creating a custom input generator]] for more.
+* `Input`: the input generator to use. This will be responsible for creating the input file passed to the docker. Try to re-use the existing ones if they make sense to your scanner. If they don't, see [[Creating Custom Input Generators and Parsers]] for more.
 * `Parser`: the result parser. This is function that will take the files from scanner container `/output` and process them (into Surface). Re-using existing parsers won't make sense most of the times (as new scanners usually serve different purposes and different outputs), but leaving this field blank will use the `Raw Result` parser, that simply takes the whole raw files and saves them to DB. This is useful to make a quick first run of a scanner image without committing any code to Surface (if the input already exists).
 
 
